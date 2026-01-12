@@ -1,0 +1,5 @@
+MAIN_PAGE_URL = 'https://stellarburgers.education-services.ru/'
+PROFILE_PAGE_URL = f'{MAIN_PAGE_URL}account/profile'
+REGISTRATION_PAGE_URL = f'{MAIN_PAGE_URL}register'
+LOGIN_PAGE_URL = f'{MAIN_PAGE_URL}login'
+ORDER_FEED_PAGE_URL = f'{MAIN_PAGE_URL}feed'
